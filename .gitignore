@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment (contains API keys)
+.env
+.env.local
+.env.production
+
+# Conversation data (picks do usuário — dados pessoais de leads)
+server/data/
+
+# Knowledge base (conteúdo proprietário — cada usuário cria a sua)
+server/knowledge/*/
+!server/knowledge/README.md
+
+# OS
+.DS_Store
+Thumbs.db

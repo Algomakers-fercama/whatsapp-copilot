@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "WhatsApp Copilot",
+  "version": "0.1.0",
+  "description": "Copiloto de respostas com IA para WhatsApp Web. Gera sugestões, você escolhe e envia manualmente.",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": [
+    "https://web.whatsapp.com/*",
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["content.js"],
+      "css": ["panel.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "WhatsApp Copilot"
+  }
+}

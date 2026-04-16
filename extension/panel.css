@@ -1,0 +1,154 @@
+#wpp-copilot-root {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+#wpp-copilot-root .wpc-card {
+  width: 320px;
+  background: #ffffff;
+  color: #111827;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+#wpp-copilot-root.wpc-minimized .wpc-body {
+  display: none;
+}
+
+#wpp-copilot-root .wpc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: #075e54;
+  color: #fff;
+}
+
+#wpp-copilot-root .wpc-title {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+#wpp-copilot-root .wpc-btn-icon {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+#wpp-copilot-root .wpc-btn-icon:hover { background: rgba(255,255,255,0.15); }
+
+#wpp-copilot-root .wpc-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#wpp-copilot-root .wpc-label {
+  font-size: 12px;
+  color: #374151;
+  font-weight: 500;
+}
+
+#wpp-copilot-root .wpc-select,
+#wpp-copilot-root .wpc-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  background: #fff;
+  color: #111827;
+}
+
+#wpp-copilot-root .wpc-textarea {
+  min-height: 56px;
+  resize: vertical;
+}
+
+#wpp-copilot-root .wpc-btn-primary {
+  background: #25d366;
+  color: #062b23;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 4px;
+}
+#wpp-copilot-root .wpc-btn-primary:hover { background: #1ebf5a; }
+
+#wpp-copilot-root .wpc-status {
+  font-size: 12px;
+  min-height: 16px;
+}
+#wpp-copilot-root .wpc-status-info  { color: #4b5563; }
+#wpp-copilot-root .wpc-status-ok    { color: #047857; }
+#wpp-copilot-root .wpc-status-error { color: #b91c1c; }
+
+#wpp-copilot-root .wpc-stage-badge {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-bottom: 2px;
+}
+#wpp-copilot-root .wpc-stage-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #065f46;
+}
+#wpp-copilot-root .wpc-stage-reason {
+  font-size: 11px;
+  color: #047857;
+  margin-top: 2px;
+  line-height: 1.35;
+}
+
+#wpp-copilot-root .wpc-suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+#wpp-copilot-root .wpc-suggestion {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px;
+  background: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#wpp-copilot-root .wpc-suggestion-text {
+  font-size: 13px;
+  color: #111827;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+#wpp-copilot-root .wpc-btn-copy {
+  align-self: flex-end;
+  background: #111827;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+#wpp-copilot-root .wpc-btn-copy:hover { background: #374151; }
